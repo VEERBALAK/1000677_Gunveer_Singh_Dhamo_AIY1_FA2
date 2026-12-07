@@ -1,0 +1,347 @@
+[
+ {
+  "input": [
+   "India",
+   "Rajasthan",
+   "Not decided",
+   "Planning",
+   "August",
+   "What to grow",
+   [
+    "Low water use"
+   ]
+  ],
+  "output": {
+   "summary": "In August, you can plant short-duration crops like millets and pulses that need very little water. These crops fit Rajasthan's climate well and mature quickly.",
+   "suggestions": [
+    {
+     "title": "Pearl Millet (Bajra)",
+     "detail": "Plant short-duration Bajra varieties in early August.",
+     "why": "It handles heat very well and requires very little water to grow."
+    },
+    {
+     "title": "Cluster Bean (Guar)",
+     "detail": "Sow Guar seeds directly in light or sandy soil.",
+     "why": "It tolerates long dry spells and improves soil health for future crops."
+    },
+    {
+     "title": "Moth Bean",
+     "detail": "Plant Moth Bean seeds as a durable dryland crop.",
+     "why": "It survives extreme drought and hot weather better than most crops."
+    },
+    {
+     "title": "Mung Bean (Green Gram)",
+     "detail": "Choose fast-growing Mung Bean varieties for sowing this month.",
+     "why": "It matures in about 60 to 70 days using minimal irrigation."
+    },
+    {
+     "title": "Sesame (Til)",
+     "detail": "Sow Sesame in fields that do not hold standing water.",
+     "why": "It needs very low water and yields valuable oilseeds."
+    }
+   ],
+   "caution": "Please check with your local agriculture officer or Krishi Vigyan Kendra to pick the best seed varieties for your exact district."
+  }
+ },
+ {
+  "input": [
+   "Ghana",
+   "Ashanti Region",
+   "Maize",
+   "Growing",
+   "June",
+   "Pest and disease control",
+   [
+    "Low cost"
+   ]
+  ],
+  "output": {
+   "summary": "During the rainy season in June, young maize in the Ashanti Region is at high risk from pests like Fall Armyworm. You can protect your crop using simple, low-cost methods like wood ash, neem spray, and regular farm cleaning.",
+   "suggestions": [
+    {
+     "title": "Drop wood ash into plant centers",
+     "detail": "Put a small pinch of dry wood ash or clean sand directly into the funnel of each maize plant.",
+     "why": "This suffocates Fall Armyworm caterpillars hiding inside the leaves without costing any money."
+    },
+    {
+     "title": "Spray natural neem leaf water",
+     "detail": "Crush fresh neem leaves, soak them in water overnight, strain the liquid, and spray it on affected leaves.",
+     "why": "Neem tastes bitter to pests and stops caterpillars from eating your growing maize."
+    },
+    {
+     "title": "Handpick and destroy caterpillars",
+     "detail": "Walk through your farm in the early morning to find and crush visible worms on the leaves.",
+     "why": "Removing pests by hand early in the season stops them from multiplying and causing major damage."
+    },
+    {
+     "title": "Clear weeds around the maize",
+     "detail": "Weed your farm regularly during this wet month to keep the ground around your crop clean.",
+     "why": "Weeds hide harmful bugs and hold extra wetness that causes leaf diseases."
+    },
+    {
+     "title": "Remove yellow or sickly plants",
+     "detail": "Pull up plants that show severe yellow streaks or heavy rotting and bury them far from your field.",
+     "why": "Removing sick plants prevents crop diseases from spreading to your healthy growing maize."
+    }
+   ],
+   "caution": "Consult your local Ministry of Food and Agriculture (MoFA) extension officer in your district for advice before buying any chemical pesticides."
+  }
+ },
+ {
+  "input": [
+   "Canada",
+   "Saskatchewan",
+   "Wheat",
+   "Sowing",
+   "May",
+   "Soil and fertiliser",
+   []
+  ],
+  "output": {
+   "summary": "May is the main planting month for spring wheat in Saskatchewan, making correct fertilizer placement at sowing vital. Providing balanced nutrients early helps wheat seedlings thrive in cool spring soils.",
+   "suggestions": [
+    {
+     "title": "Test your soil first",
+     "detail": "Collect soil samples from your field to check current nutrient levels before applying fertilizer.",
+     "why": "This prevents spending money on extra fertilizer that your soil already has."
+    },
+    {
+     "title": "Apply starter phosphorus near the seed",
+     "detail": "Place a small, safe amount of phosphate fertilizer right in or near the seed row.",
+     "why": "Cool Prairie soils in May make it hard for young roots to absorb nutrients, and phosphorus gives early roots a boost."
+    },
+    {
+     "title": "Keep high nitrogen away from seeds",
+     "detail": "Band your main nitrogen fertilizer to the side or below the seed instead of in the seed row.",
+     "why": "Putting too much nitrogen directly next to wheat seeds can burn them and hurt germination."
+    },
+    {
+     "title": "Include sulfur for protein quality",
+     "detail": "Add a small dose of sulfur fertilizer if your soil test shows low levels or if you have sandy soil.",
+     "why": "Wheat requires sulfur alongside nitrogen to grow healthy plants and produce good grain protein."
+    }
+   ],
+   "caution": "Check with the Saskatchewan Ministry of Agriculture or a local crop advisor to determine safe seed-placed fertilizer limits for your specific soil moisture and equipment."
+  }
+ },
+ {
+  "input": [
+   "India",
+   "Gujarat",
+   "Cotton",
+   "Flowering",
+   "September",
+   "Pest and disease control",
+   [
+    "Organic"
+   ]
+  ],
+  "output": {
+   "summary": "During September in Gujarat, humid weather can bring bollworms and sucking pests to your flowering cotton. Protect your crop using simple organic sprays, traps, and field cleaning techniques.",
+   "suggestions": [
+    {
+     "title": "Neem oil spray",
+     "detail": "Mix pure neem oil with water and spray it on the leaves every ten days.",
+     "why": "Neem acts as a natural repellant against sucking insects like aphids and whiteflies."
+    },
+    {
+     "title": "Pheromone traps",
+     "detail": "Install four to five pink bollworm traps in each acre of your field.",
+     "why": "Traps help catch male moths early before they can breed and damage flower buds."
+    },
+    {
+     "title": "Yellow sticky traps",
+     "detail": "Hang yellow plastic sheets coated with grease or castor oil near plant tops.",
+     "why": "The bright yellow color attracts flying insects like whiteflies and thrips away from your flowers."
+    },
+    {
+     "title": "Sour buttermilk spray",
+     "detail": "Spray fermented sour buttermilk mixed with water onto your crop foliage.",
+     "why": "This traditional spray helps prevent fungal leaf spots caused by late monsoon moisture."
+    },
+    {
+     "title": "Clean damaged buds",
+     "detail": "Pluck off flower buds that look dropped or damaged and bury them outside the field.",
+     "why": "Removing infested buds stops young worms from moving to new healthy bolls."
+    }
+   ],
+   "caution": "Always consult your local Krishi Vigyan Kendra or extension officer to confirm pest types before using new organic mixtures."
+  }
+ },
+ {
+  "input": [
+   "Ghana",
+   "Northern Region",
+   "Cassava",
+   "Harvest",
+   "December",
+   "Harvest and storage",
+   []
+  ],
+  "output": {
+   "summary": "Harvest your cassava carefully during the dry December weather to prevent root damage. Process or store the roots quickly in a cool place so they do not spoil in the heat.",
+   "suggestions": [
+    {
+     "title": "Harvest early in the morning",
+     "detail": "Dig up cassava roots early in the day while the ground is still cool.",
+     "why": "This helps prevent tubers from cracking in the hard, dry soil during the heat."
+    },
+    {
+     "title": "Handle roots with care",
+     "detail": "Avoid cutting or bruising the cassava tubers when lifting them from the soil.",
+     "why": "Damaged roots spoil very quickly in the dry Harmattan heat."
+    },
+    {
+     "title": "Store in cool shady pits",
+     "detail": "Bury fresh, undamaged roots in a shady pit lined with clean moist leaves if you cannot process them right away.",
+     "why": "Keeping roots cool and away from dry air extends their fresh life for several days."
+    },
+    {
+     "title": "Sun-dry cassava chips on raised racks",
+     "detail": "Slice clean tubers and spread them on raised platforms under the strong December sun.",
+     "why": "Hot dry winds will dry the cassava quickly and safely to prevent mold."
+    },
+    {
+     "title": "Process roots quickly",
+     "detail": "Grate cassava for gari or press it for flour within two days of harvest.",
+     "why": "Fast processing turns perishable tubers into shelf-stable food before rot sets in."
+    }
+   ],
+   "caution": "Check with your local agricultural extension officer in the Northern Region for safe methods to protect stored cassava chips from insects."
+  }
+ },
+ {
+  "input": [
+   "Canada",
+   "Ontario",
+   "Not decided",
+   "Planning",
+   "March",
+   "Irrigation / water",
+   [
+    "Small land (under 2 acres)"
+   ]
+  ],
+  "output": {
+   "summary": "March is the ideal time in Ontario to plan a water system for your small land before spring planting starts. Focus on simple, water-saving setups that match your land size and budget.",
+   "suggestions": [
+    {
+     "title": "Choose drip irrigation",
+     "detail": "Plan to use flexible drip tape along your future crop rows.",
+     "why": "Drip systems deliver water straight to root zones, saving water and keeping leaves dry to prevent disease."
+    },
+    {
+     "title": "Test your water source",
+     "detail": "Check your well or outdoor water hookup to make sure it flows cleanly and reliable.",
+     "why": "Testing in early spring ensures you have enough clean water before summer heat arrives."
+    },
+    {
+     "title": "Divide your land into zones",
+     "detail": "Group your small plot into two or three smaller watering areas instead of one big area.",
+     "why": "Watering smaller sections one at a time keeps your water pressure strong without needing expensive pumps."
+    },
+    {
+     "title": "Collect spring rain",
+     "detail": "Set up rain barrels or storage totes under roof gutters to catch early spring rain.",
+     "why": "Storing rain gives you a free source of soft water for delicate young seedlings."
+    },
+    {
+     "title": "Map out low spots",
+     "detail": "Watch where snow melts and creates puddles on your land this month.",
+     "why": "Spotting wet areas now helps you fix poor drainage before planting your crops."
+    }
+   ],
+   "caution": "If you plan to draw water from a nearby pond or stream, check with the Ontario Ministry of Agriculture, Food and Rural Affairs (OMAFRA) about local water use rules."
+  }
+ },
+ {
+  "temp": 0.1,
+  "input": [
+   "India",
+   "Rajasthan",
+   "Not decided",
+   "Planning",
+   "August",
+   "What to grow",
+   [
+    "Low water use"
+   ]
+  ],
+  "output": {
+   "summary": "In August, you can plant quick-growing, drought-resistant crops in Rajasthan. Fast-maturing pulses and millets are ideal because they require very little water.",
+   "suggestions": [
+    {
+     "title": "Moth Bean (Matki)",
+     "detail": "Sow short-duration moth bean seeds during early August.",
+     "why": "It requires very little water and thrives in dry, sandy soil."
+    },
+    {
+     "title": "Cluster Bean (Guar)",
+     "detail": "Plant cluster bean seeds which grow well with light rain.",
+     "why": "This crop handles drought easily and enriches your soil for future crops."
+    },
+    {
+     "title": "Pearl Millet (Bajra)",
+     "detail": "Choose quick-maturing varieties of pearl millet for late sowing.",
+     "why": "It is well-suited to Rajasthan climate and gives good fodder for farm animals."
+    },
+    {
+     "title": "Horse Gram (Kulthi)",
+     "detail": "Sow horse gram pulses as a low-cost crop this month.",
+     "why": "It grows well in poor soil and needs minimal water to mature."
+    },
+    {
+     "title": "Sesame (Til)",
+     "detail": "Plant fast-maturing sesame seeds before the rainy season ends.",
+     "why": "It yields valuable oilseeds and can tolerate dry spells after early growth."
+    }
+   ],
+   "caution": "Check with your local Krishi Vigyan Kendra or agriculture officer to pick the best fast-maturing seed varieties for your specific district."
+  }
+ },
+ {
+  "temp": 0.9,
+  "input": [
+   "India",
+   "Rajasthan",
+   "Not decided",
+   "Planning",
+   "August",
+   "What to grow",
+   [
+    "Low water use"
+   ]
+  ],
+  "output": {
+   "summary": "In August, choosing fast-growing crops that use very little water is the best choice for Rajasthan's climate. Pulses, coarse grains, and oilseeds planted now can yield a good harvest with minimal rain.",
+   "suggestions": [
+    {
+     "title": "Pearl Millet (Bajra)",
+     "detail": "Sow fast-maturing varieties of pearl millet right away.",
+     "why": "It survives high heat and needs very little water to grow well in sandy soil."
+    },
+    {
+     "title": "Moth Bean",
+     "detail": "Plant moth bean seeds in your fields this month.",
+     "why": "This crop handles dry spells extremely well and helps improve soil health."
+    },
+    {
+     "title": "Cluster Bean (Guar)",
+     "detail": "Sow cluster bean seeds before the main monsoon rains end.",
+     "why": "It thrives in dry climate conditions and requires very little irrigation."
+    },
+    {
+     "title": "Sesame (Til)",
+     "detail": "Choose short-duration sesame seeds for planting in August.",
+     "why": "Sesame uses very little water and earns a good market price as a cash crop."
+    },
+    {
+     "title": "Horse Gram (Kulthi)",
+     "detail": "Sow horse gram if rainfall in your area has been very low.",
+     "why": "It grows strongly in poor soil with almost no extra water needed."
+    }
+   ],
+   "caution": "Rainfall varies across Rajasthan districts, so check with your local agricultural officer (Krishi Vigyan Kendra) to get the best seed varieties for your local soil."
+  }
+ }
+]
